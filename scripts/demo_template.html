@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deficiency to quote</title>
+<meta name="description" content="Inspection reports from three acquired branches become priced repair quotes an office can approve. Claude with code guardrails against a keyword template, on the same 30 reports and the same go-live gate.">
+<!-- Run scripts/demo_chrome.py on this file after writing it: it adds the shared kit stylesheet, the header and the footer. -->
+<style>
+/* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
+
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:38em}
+/* verdict: the same 25 cases under the same gate, one square per case */
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
+.vhead h2{all:unset;font:300 22px/1.2 var(--serif)}
+.vhead p{margin:0;color:var(--ink-2);font-size:15px}
+.vhead p b{color:var(--ink)}
+.vrow,.arow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em 5.5em;align-items:center;gap:20px;padding:22px 24px}
+.vrow+.vrow{border-top:1px solid var(--rule-soft)}
+.vwho b,.awho b{display:block;font:300 20px/1.2 var(--serif)}
+.vwho span,.awho span{display:block;color:var(--ink-2);font-size:14px;line-height:1.4;margin-top:4px}
+.strip{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:4px}
+.cell{display:block;aspect-ratio:1;border-radius:4px;border:1.5px solid transparent;transition:transform .2s var(--ease),box-shadow .2s}
+.cell.pass{background:var(--green)}
+.cell.fail{background:var(--paper);border-color:var(--ink)}
+.cell.crit{background:var(--ink)}
+.cell:hover,.cell:focus-visible,.cell.lit{transform:translateY(-3px);box-shadow:0 6px 12px -6px rgb(27 26 23/.5)}
+.vscore b{font:300 44px/1 var(--serif)}
+.vscore span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:4px}
+.gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
+.gate.go{background:var(--green-wash);color:var(--green)}
+.gate.nogo{background:var(--ink);color:var(--paper)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
+/* page body: content and a side column */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.point{font-size:17px;max-width:40em;margin:0}
+.point b{font-weight:500}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button span{font-weight:400;opacity:.8}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.n{font-family:var(--mono);font-size:13px}
+.tag{font:400 12px/1 var(--mono);border:1px solid var(--rule);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.tx{max-width:340px}.ch{font-size:13px;color:var(--ink-2);margin-top:4px}
+.v{white-space:nowrap;font-weight:500}
+.v.ok{color:var(--green)}
+.v.bad{white-space:normal;color:var(--ink)}
+.v.bad.crit::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--ink);margin-right:6px;vertical-align:1px}
+.why{font-weight:400;font-size:13px;color:var(--ink-2);margin-top:4px;max-width:240px}
+#cases tr.lit td{background:var(--green-wash)}
+#cases tr{scroll-margin-top:24px}
+.abl{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.arow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em}
+.arow+.arow{border-top:1px solid var(--rule-soft)}
+.ascore{font:400 15px/1 var(--sans);color:var(--ink-2)}
+.ascore b{font:300 30px/1 var(--serif);color:var(--ink)}
+.ascore span{display:block;font-size:13px;margin-top:4px}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#f7f7f5}
+.rule div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rule h3{margin:0 0 6px;font:300 22px/1.2 var(--serif)}
+.rule p{margin:0 0 10px;font-size:15px;opacity:.85}
+.rule ul{margin:0;font-size:15px}
+.rule div:last-child li::marker{color:rgb(244 242 236/.6)}
+.sev{font:500 12px/1 var(--mono);padding:4px 8px;border-radius:999px;border:1px solid var(--rule)}
+.sev-critical{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sev-low{color:var(--ink-2)}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px;order:2}
+ .vrow{grid-template-columns:minmax(0,1fr) auto;gap:14px 16px}
+ .vrow .strip{grid-column:1/-1;grid-row:2}
+ .vscore{grid-row:3}.vrow .gate{grid-row:3}
+ .arow{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}
+ .arow .strip{grid-column:1/-1;grid-row:2}
+ .ascore{grid-column:2;grid-row:1}
+ .rule{grid-template-columns:1fr}
+}
+@media (max-width:640px){.vrow,.arow{padding:18px}.vhead{padding:16px 18px}.strip{gap:3px}.tx{max-width:none}}
+@media (prefers-reduced-motion:reduce){.cell{transition:none}}
+
+/* ---- page-specific rules go here ---- */
+.appframe{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--paper)}
+.appframe iframe{display:block;width:100%;height:760px;border:0}
+.open{margin:10px 0 0;font-size:14px}
+.dots{width:100%;height:auto;margin-top:8px}
+.dots .grid{stroke:var(--rule-soft)}.dots .zero{stroke:var(--ink);stroke-dasharray:3 3}
+.dots .tick{font:12px var(--mono);fill:var(--ink-2);font-variant-numeric:tabular-nums}
+.dots .lab{font:12px var(--mono);fill:var(--ink-2)}
+.dots .who{font:300 18px var(--serif);fill:var(--ink)}.dots .sub{font:12px var(--sans);fill:var(--ink-2)}
+.dots circle.on{fill:var(--green)}.dots circle.over{fill:var(--ink)}.dots circle.under{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+.dlegend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2);margin-top:6px}
+.dlegend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.dlegend .on{background:var(--green)}.dlegend .over{background:var(--ink)}.dlegend .under{border:1.5px solid var(--ink)}
+.scroll{overflow-x:auto}
+.steps{margin:0;padding-left:1.2em;font-size:16px;max-width:42em}.steps li{margin:6px 0}
+@media (max-width:640px){.appframe iframe{height:900px}}
+</style></head><body><main>
+
+<div class="head">
+<h1>Deficiency to quote</h1>
+<p class="lead">A fire and life safety company that keeps buying local branches gets inspection reports in three different shapes. This turns each report into a priced repair quote an office person can approve, and flags any system that is out of service so the customer gets a call the same day.</p>
+</div>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h">Same 30 reports, same gate</h2><p>Gate: <b>27 of 30 on every run, every impairment caught, no critical errors</b></p></div>
+  {{VROWS}}
+  <div class="legend"><span><i class="pass"></i>Passed on all 3 runs</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical: overbilled or missed an impairment</span><span>Each square is one report. Select one to read it.</span></div>
+</section>
+
+<div class="layout">
+<div class="content">
+  <h2 id="try">Try the review screen</h2>
+  <p class="point">The office works one queue. Impairments sit at the top. Each quote line shows the report words behind it; hover a line to see them in the report. Switch between the two drafters to compare.</p>
+  <div class="appframe"><iframe src="app/" title="Quote review screen with the recorded drafts loaded" loading="lazy"></iframe></div>
+  <p class="open"><a href="app/">Open the review screen full size</a></p>
+
+  <h2 id="why">Why it matters</h2>
+  <p class="point">After an acquisition, each branch keeps its own report format and price book for months. Deficiencies that never become a quote are repair revenue the company never sees, and a quote that bills a fix the technician already made, or a line the contract covers, costs the customer's trust. <b>Code owns the money; the model owns the reading.</b> Claude reads the report and picks items from that branch's price book. Code prices every line from the book, applies the site contract, drops any line it cannot trace to the report word for word, and adds the trip charge.</p>
+  {{COST}}
+
+  <h2 id="dollars">Where the money goes wrong</h2>
+  <p class="point">Each dot is one report: the draft's total minus the total from the answer key, on run 1.</p>
+  {{DOTS}}
+  <div class="dlegend"><span><i class="on"></i>Matches the key</span><span><i class="over"></i>Billed too much</span><span><i class="under"></i>Billed too little</span></div>
+
+  <h2 id="how">How it works</h2>
+  <ol class="steps">
+    <li><b>Read.</b> Claude gets the report and two tools: search this branch's price book, and read the site contract.</li>
+    <li><b>Propose.</b> It submits quote lines (SKU, quantity, the exact report words), impairments, and what not to bill with a reason: a recommendation, a fix made on site, an owner action, or a contract item.</li>
+    <li><b>Guard.</b> Code drops lines it cannot trace or price, merges an item repeated in a summary, prices from the book, applies the contract, and sets the status: urgent, ready, or needs the customer's PO.</li>
+    <li><b>Approve.</b> A person approves in the review screen; the API writes the quote and opens a work order in Postgres. The same tools are exposed as an MCP server.</li>
+  </ol>
+
+  <h2 id="detail">Every report</h2>
+  <div class="seg" role="radiogroup" aria-label="Filter reports"><button type="button" role="radio" aria-checked="true" data-t="all">All&nbsp; <span>30</span></button><button type="button" role="radio" aria-checked="false" data-t="imp">Impairments&nbsp; <span>{{N_IMP}}</span></button><button type="button" role="radio" aria-checked="false" data-t="trap">Something not to bill&nbsp; <span>{{N_TRAP}}</span></button><button type="button" role="radio" aria-checked="false" data-t="routine">Routine&nbsp; <span>{{N_ROUTINE}}</span></button></div>
+  <div class="scroll"><table class="t" id="cases"><thead><tr><th>#</th><th>Report</th><th>Answer key</th>{{HEADS}}</tr></thead><tbody>
+  {{ROWS}}
+  </tbody></table></div>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#try">Try the review screen</a><a href="#why">Why it matters</a><a href="#dollars">Where the money goes wrong</a><a href="#how">How it works</a><a href="#detail">Every report</a></nav>
+  <div><h3>Data</h3><p>Everything is invented: the company, its three branches, their price books and prices, twelve sites and their contracts, and all 30 reports with their answer key (scripts/make_data.py). The report items follow the usual scope of sprinkler, fire alarm, extinguisher and emergency lighting inspections; no text comes from any standard or any real company's forms.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12, Postgres 16, Node 22. No API key needed to grade the recorded runs.</p><pre>pip install -r requirements.txt
+pytest -q
+golive run golive.yml --agent agent:claude_replay
+uvicorn api.main:app</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/deficiency-to-quote">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const seg=[...document.querySelectorAll('.seg button')];
+seg.forEach(b=>b.addEventListener('click',()=>{
+ seg.forEach(x=>x.setAttribute('aria-checked',String(x===b)));
+ const t=b.dataset.t;document.querySelectorAll('#cases tbody tr').forEach(r=>r.hidden=!(t==='all'||r.dataset.tier===t));
+}));
+document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{
+ document.querySelectorAll('#cases tr.lit').forEach(r=>r.classList.remove('lit'));
+ seg.forEach(x=>x.setAttribute('aria-checked',String(x.dataset.t==='all')));
+ document.querySelectorAll('#cases tbody tr').forEach(r=>r.hidden=false);
+ const row=document.getElementById('case-'+c.dataset.case); row&&row.classList.add('lit');
+}));
+</script></body></html>

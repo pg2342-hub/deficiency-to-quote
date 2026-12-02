@@ -1,0 +1,21 @@
+REPORT OF INSPECTION AND TESTING    Branch 204    No. 204-0008
+Property: Elm Street Office Park (S-08)    Date: 2026-10-10    Inspector: M. Lindqvist
+
+SECTION 1  GENERAL
+1.1 Systems in service on arrival: YES
+
+SECTION 2  TESTS
+2.1 Main drain test performed: static 70 psi, residual 61 psi. Satisfactory.
+2.2 Waterflow alarm transmitted to central station in 42 seconds. Satisfactory.
+2.3 All other initiating devices tested. Satisfactory.
+
+SECTION 6  DEFICIENCIES
+6.1 Fire department connection is missing 2 caps.
+6.2 Spare sprinkler cabinet does not contain the required heads and wrench.
+6.N Storage piled within 18 inches of sprinklers in break room; owner must relocate storage.
+
+SECTION 7  IMPAIRMENTS
+None.
+
+SUMMARY (repeats items listed above, for the owner)
+- Fire department connection is missing 2 caps.

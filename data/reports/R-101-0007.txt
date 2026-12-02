@@ -1,0 +1,14 @@
+INSPECTION REPORT | Branch 101 | R-101-0007
+Site: S-07 Riverside Self Storage
+Inspection: annual sprinkler, fire alarm, extinguishers, emergency lighting | Date: 2026-09-09 | Tech: T. Okafor
+
+ITEM | LOCATION | RESULT | NOTES
+FDC | Riser room | FAIL | 3 FDC caps missing
+Main drain test | Riser room | PASS | Static 72 / residual 64
+Notification | lobby | FAIL | 2 horn strobes not operating, lobby
+Waterflow alarm | Riser room | PASS | Signal 38 sec
+Recommendation | east wing hallway | NOTE | Consider upgrading panel to addressable system
+Clearance | loading dock | NOTE | Storage within 18 in. of heads, loading dock, owner to relocate
+Alarm valve | Riser room | PASS | 
+
+OVERALL: Deficiencies noted

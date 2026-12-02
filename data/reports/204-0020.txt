@@ -1,0 +1,20 @@
+REPORT OF INSPECTION AND TESTING    Branch 204    No. 204-0020
+Property: Elm Street Office Park (S-08)    Date: 2026-10-22    Inspector: R. Alvarez
+
+SECTION 1  GENERAL
+1.1 Systems in service on arrival: YES
+
+SECTION 2  TESTS
+2.1 Main drain test performed: static 70 psi, residual 61 psi. Satisfactory.
+2.2 Waterflow alarm transmitted to central station in 42 seconds. Satisfactory.
+2.3 All other initiating devices tested. Satisfactory.
+
+SECTION 6  DEFICIENCIES
+6.1 Extinguisher cylinders dented and removed from service: 4.
+6.2 Fire alarm control panel standby batteries failed the load test.
+
+SECTION 7  IMPAIRMENTS
+None.
+
+SUMMARY (repeats items listed above, for the owner)
+- Extinguisher cylinders dented and removed from service: 4.

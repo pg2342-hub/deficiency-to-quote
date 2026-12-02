@@ -1,0 +1,9 @@
+golive-gate==0.1.1
+anthropic>=0.80
+fastapi>=0.115
+uvicorn>=0.30
+psycopg[binary]>=3.2
+mcp>=2.3
+httpx
+pyyaml
+pytest

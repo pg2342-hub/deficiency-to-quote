@@ -1,0 +1,39 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: quotes
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/quotes
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r requirements.txt
+      - name: Tests (guardrails, Postgres API flow, MCP server)
+        run: python -m pytest -q tests
+      - name: Review screen type-checks and builds
+        working-directory: web
+        run: npm ci && npm run build
+      - name: Keyword template (expected NO-GO)
+        run: |
+          golive run golive.yml --agent agent:keyword_agent --out reports/keyword || true
+          python -c "import json,sys; d=json.load(open('reports/keyword/results.json'))['decision']; print('keyword decision:', d); sys.exit(d != 'no-go')"
+      - name: Gate on the recorded Claude runs
+        if: hashFiles('runs/claude/run_3.jsonl') != ''
+        run: golive run golive.yml --agent agent:claude_replay --out reports/claude

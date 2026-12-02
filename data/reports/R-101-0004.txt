@@ -1,0 +1,12 @@
+INSPECTION REPORT | Branch 101 | R-101-0004
+Site: S-04 Lakeside Elementary
+Inspection: annual sprinkler, fire alarm, extinguishers, emergency lighting | Date: 2026-09-06 | Tech: D. Patel
+
+ITEM | LOCATION | RESULT | NOTES
+Waterflow alarm | Riser room | PASS | Signal 38 sec
+Tamper switch | Riser room | FAIL | OS&Y tamper did not signal panel when valve operated
+Alarm valve | Riser room | PASS | 
+Spare head cabinet | Riser room | FAIL | Cabinet short heads, no wrench
+Main drain test | Riser room | PASS | Static 72 / residual 64
+
+OVERALL: Deficiencies noted

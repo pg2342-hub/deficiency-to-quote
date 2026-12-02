@@ -1,0 +1,21 @@
+REPORT OF INSPECTION AND TESTING    Branch 204    No. 204-0002
+Property: Harbor Point Apartments (S-02)    Date: 2026-10-04    Inspector: T. Okafor
+
+SECTION 1  GENERAL
+1.1 Systems in service on arrival: NO, see Section 7
+
+SECTION 2  TESTS
+2.1 Main drain test performed: static 70 psi, residual 61 psi. Satisfactory.
+2.2 Waterflow alarm transmitted to central station in 42 seconds. Satisfactory.
+2.3 All other initiating devices tested. Satisfactory.
+
+SECTION 6  DEFICIENCIES
+6.1 Portable extinguishers found undercharged: 1 unit.
+6.2 Sidewall sprinklers in stairwell B show corrosion; replace 1.
+6.N One escutcheon was loose and was reseated by the inspector during the visit, no charge.
+
+SECTION 7  IMPAIRMENTS
+IMPAIRMENT: sectional control valve found shut; system not in service at time of inspection.
+
+SUMMARY (repeats items listed above, for the owner)
+- Portable extinguishers found undercharged: 1 unit.

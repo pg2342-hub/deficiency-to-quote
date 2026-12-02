@@ -1,0 +1,13 @@
+INSPECTION REPORT | Branch 101 | R-101-0016
+Site: S-04 Lakeside Elementary
+Inspection: annual sprinkler, fire alarm, extinguishers, emergency lighting | Date: 2026-09-18 | Tech: J. Ramos
+
+ITEM | LOCATION | RESULT | NOTES
+Main drain test | Riser room | PASS | Static 72 / residual 64
+FDC | Riser room | FAIL | 2 FDC caps missing
+Spare head cabinet | Riser room | FAIL | Cabinet short heads, no wrench
+Waterflow alarm | Riser room | PASS | Signal 38 sec
+Alarm valve | Riser room | PASS | 
+Clearance | 3rd floor north | NOTE | Storage within 18 in. of heads, 3rd floor north, owner to relocate
+
+OVERALL: Deficiencies noted

@@ -1,0 +1,12 @@
+INSPECTION REPORT | Branch 101 | R-101-0025
+Site: S-01 Northgate Medical Office
+Inspection: annual sprinkler, fire alarm, extinguishers, emergency lighting | Date: 2026-09-27 | Tech: R. Alvarez
+
+ITEM | LOCATION | RESULT | NOTES
+Alarm valve | Riser room | PASS | 
+Waterflow alarm | Riser room | PASS | Signal 38 sec
+Smoke detectors | stairwell B | FAIL | 4 detectors failed functional test, stairwell B
+Escutcheons | kitchen | FAIL | 1 escutcheon missing at ceiling, kitchen
+Main drain test | Riser room | PASS | Static 72 / residual 64
+
+OVERALL: Deficiencies noted

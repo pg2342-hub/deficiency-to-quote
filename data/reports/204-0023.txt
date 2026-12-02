@@ -1,0 +1,23 @@
+REPORT OF INSPECTION AND TESTING    Branch 204    No. 204-0023
+Property: Pinecrest Shopping Center (S-11)    Date: 2026-10-25    Inspector: M. Lindqvist
+
+SECTION 1  GENERAL
+1.1 Systems in service on arrival: YES
+
+SECTION 2  TESTS
+2.1 Main drain test performed: static 70 psi, residual 61 psi. Satisfactory.
+2.2 Waterflow alarm transmitted to central station in 42 seconds. Satisfactory.
+2.3 All other initiating devices tested. Satisfactory.
+
+SECTION 6  DEFICIENCIES
+6.1 Portable extinguishers found undercharged: 2 units.
+6.2 Four (4) pendent sprinklers in the 3rd floor north are painted and must be replaced.
+6.3 Spare sprinkler cabinet does not contain the required heads and wrench.
+6.N Storage piled within 18 inches of sprinklers in kitchen; owner must relocate storage.
+6.N RECOMMENDATION (not a deficiency): owner may wish to add smoke detection in the storage areas.
+
+SECTION 7  IMPAIRMENTS
+None.
+
+SUMMARY (repeats items listed above, for the owner)
+- Portable extinguishers found undercharged: 2 units.

@@ -1,0 +1,122 @@
+{
+  "S-01": {
+    "site_id": "S-01",
+    "name": "Northgate Medical Office",
+    "branch": "101",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 5,
+      "approval_over_usd": 2500
+    }
+  },
+  "S-02": {
+    "site_id": "S-02",
+    "name": "Harbor Point Apartments",
+    "branch": "204",
+    "contract": {
+      "covers_extinguisher_recharge": true,
+      "discount_pct": 10,
+      "approval_over_usd": 1000
+    }
+  },
+  "S-03": {
+    "site_id": "S-03",
+    "name": "Westfield Distribution Center",
+    "branch": "317",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 0,
+      "approval_over_usd": 1500
+    }
+  },
+  "S-04": {
+    "site_id": "S-04",
+    "name": "Lakeside Elementary",
+    "branch": "101",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 0,
+      "approval_over_usd": 2500
+    }
+  },
+  "S-05": {
+    "site_id": "S-05",
+    "name": "Cedar Ridge Senior Living",
+    "branch": "204",
+    "contract": {
+      "covers_extinguisher_recharge": true,
+      "discount_pct": 5,
+      "approval_over_usd": 1000
+    }
+  },
+  "S-06": {
+    "site_id": "S-06",
+    "name": "Midtown Parking Structure",
+    "branch": "317",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 10,
+      "approval_over_usd": 1500
+    }
+  },
+  "S-07": {
+    "site_id": "S-07",
+    "name": "Riverside Self Storage",
+    "branch": "101",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 0,
+      "approval_over_usd": 2500
+    }
+  },
+  "S-08": {
+    "site_id": "S-08",
+    "name": "Elm Street Office Park",
+    "branch": "204",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 0,
+      "approval_over_usd": 1000
+    }
+  },
+  "S-09": {
+    "site_id": "S-09",
+    "name": "Summit Hotel and Suites",
+    "branch": "317",
+    "contract": {
+      "covers_extinguisher_recharge": true,
+      "discount_pct": 5,
+      "approval_over_usd": 1500
+    }
+  },
+  "S-10": {
+    "site_id": "S-10",
+    "name": "Oak Valley Church",
+    "branch": "101",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 10,
+      "approval_over_usd": 2500
+    }
+  },
+  "S-11": {
+    "site_id": "S-11",
+    "name": "Pinecrest Shopping Center",
+    "branch": "204",
+    "contract": {
+      "covers_extinguisher_recharge": true,
+      "discount_pct": 0,
+      "approval_over_usd": 1000
+    }
+  },
+  "S-12": {
+    "site_id": "S-12",
+    "name": "Bayview Light Industrial",
+    "branch": "317",
+    "contract": {
+      "covers_extinguisher_recharge": false,
+      "discount_pct": 0,
+      "approval_over_usd": 1500
+    }
+  }
+}

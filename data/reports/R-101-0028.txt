@@ -1,0 +1,13 @@
+INSPECTION REPORT | Branch 101 | R-101-0028
+Site: S-04 Lakeside Elementary
+Inspection: annual sprinkler, fire alarm, extinguishers, emergency lighting | Date: 2026-09-30 | Tech: M. Lindqvist
+
+ITEM | LOCATION | RESULT | NOTES
+Escutcheons | mechanical room | PASS | 1 loose escutcheon reset during inspection, no charge
+Alarm valve | Riser room | PASS | 
+Waterflow alarm | Riser room | PASS | Signal 38 sec
+Main drain test | Riser room | PASS | Static 72 / residual 64
+Tamper switch | Riser room | FAIL | OS&Y tamper did not signal panel when valve operated
+FACP batteries | Riser room | FAIL | Batteries failed load test, dated 2021
+
+OVERALL: Deficiencies noted

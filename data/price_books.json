@@ -1,0 +1,398 @@
+{
+  "101": {
+    "branch": "101",
+    "name": "Branch 101 (acquired 2024)",
+    "items": [
+      {
+        "sku": "101-008",
+        "catalog_key": "head_std",
+        "description": "Sprinkler head, std pendent, replace",
+        "unit": "each",
+        "unit_price": 68.0
+      },
+      {
+        "sku": "101-015",
+        "catalog_key": "head_sidewall",
+        "description": "Sprinkler head, sidewall, replace",
+        "unit": "each",
+        "unit_price": 82.0
+      },
+      {
+        "sku": "101-022",
+        "catalog_key": "escutcheon",
+        "description": "Escutcheon ring, replace",
+        "unit": "each",
+        "unit_price": 14.0
+      },
+      {
+        "sku": "101-029",
+        "catalog_key": "gauge",
+        "description": "Gauge, 0-300 psi, replace",
+        "unit": "each",
+        "unit_price": 96.0
+      },
+      {
+        "sku": "101-036",
+        "catalog_key": "fdc_cap",
+        "description": "FDC cap / plug, replace",
+        "unit": "each",
+        "unit_price": 58.0
+      },
+      {
+        "sku": "101-043",
+        "catalog_key": "spare_cab",
+        "description": "Spare head box, restock",
+        "unit": "each",
+        "unit_price": 145.0
+      },
+      {
+        "sku": "101-050",
+        "catalog_key": "hanger",
+        "description": "Hanger / bracing, repair",
+        "unit": "each",
+        "unit_price": 74.0
+      },
+      {
+        "sku": "101-057",
+        "catalog_key": "tamper",
+        "description": "Supervisory tamper switch, replace",
+        "unit": "each",
+        "unit_price": 265.0
+      },
+      {
+        "sku": "101-064",
+        "catalog_key": "smoke",
+        "description": "Smoke detector, replace",
+        "unit": "each",
+        "unit_price": 118.0
+      },
+      {
+        "sku": "101-071",
+        "catalog_key": "horn_strobe",
+        "description": "Horn/strobe notification device, replace",
+        "unit": "each",
+        "unit_price": 156.0
+      },
+      {
+        "sku": "101-078",
+        "catalog_key": "panel_batt",
+        "description": "FACP standby batteries, replace pair",
+        "unit": "pair",
+        "unit_price": 128.0
+      },
+      {
+        "sku": "101-085",
+        "catalog_key": "pull",
+        "description": "Pull station, replace",
+        "unit": "each",
+        "unit_price": 142.0
+      },
+      {
+        "sku": "101-092",
+        "catalog_key": "ext_recharge",
+        "description": "Extinguisher recharge",
+        "unit": "each",
+        "unit_price": 34.0
+      },
+      {
+        "sku": "101-099",
+        "catalog_key": "ext_hydro",
+        "description": "Extinguisher hydrotest",
+        "unit": "each",
+        "unit_price": 46.0
+      },
+      {
+        "sku": "101-106",
+        "catalog_key": "ext_new",
+        "description": "Extinguisher, new 10# ABC, supply and mount",
+        "unit": "each",
+        "unit_price": 92.0
+      },
+      {
+        "sku": "101-113",
+        "catalog_key": "eml_batt",
+        "description": "Emergency light battery, replace",
+        "unit": "each",
+        "unit_price": 38.0
+      },
+      {
+        "sku": "101-120",
+        "catalog_key": "exit_unit",
+        "description": "Exit/emergency combo, replace",
+        "unit": "each",
+        "unit_price": 176.0
+      },
+      {
+        "sku": "101-127",
+        "catalog_key": "trip",
+        "description": "Trip charge, repair visit",
+        "unit": "visit",
+        "unit_price": 95.0
+      }
+    ]
+  },
+  "204": {
+    "branch": "204",
+    "name": "Branch 204 (acquired 2025)",
+    "items": [
+      {
+        "sku": "SV011",
+        "catalog_key": "head_std",
+        "description": "SH-PEND replace pendent head",
+        "unit": "each",
+        "unit_price": 73.44
+      },
+      {
+        "sku": "SV018",
+        "catalog_key": "head_sidewall",
+        "description": "SH-SW replace sidewall head",
+        "unit": "each",
+        "unit_price": 88.56
+      },
+      {
+        "sku": "SV025",
+        "catalog_key": "escutcheon",
+        "description": "ESC escutcheon plate",
+        "unit": "each",
+        "unit_price": 15.12
+      },
+      {
+        "sku": "SV032",
+        "catalog_key": "gauge",
+        "description": "GA water gauge replacement",
+        "unit": "each",
+        "unit_price": 103.68
+      },
+      {
+        "sku": "SV039",
+        "catalog_key": "fdc_cap",
+        "description": "FDC plug/cap",
+        "unit": "each",
+        "unit_price": 62.64
+      },
+      {
+        "sku": "SV046",
+        "catalog_key": "spare_cab",
+        "description": "SPARE cabinet heads + wrench",
+        "unit": "each",
+        "unit_price": 156.6
+      },
+      {
+        "sku": "SV053",
+        "catalog_key": "hanger",
+        "description": "HGR hanger repair",
+        "unit": "each",
+        "unit_price": 79.92
+      },
+      {
+        "sku": "SV060",
+        "catalog_key": "tamper",
+        "description": "TS tamper switch replacement",
+        "unit": "each",
+        "unit_price": 286.2
+      },
+      {
+        "sku": "SV067",
+        "catalog_key": "smoke",
+        "description": "SD photoelectric smoke detector replacement",
+        "unit": "each",
+        "unit_price": 127.44
+      },
+      {
+        "sku": "SV074",
+        "catalog_key": "horn_strobe",
+        "description": "HS horn strobe replacement",
+        "unit": "each",
+        "unit_price": 168.48
+      },
+      {
+        "sku": "SV081",
+        "catalog_key": "panel_batt",
+        "description": "BATT 12V standby batteries (2)",
+        "unit": "pair",
+        "unit_price": 138.24
+      },
+      {
+        "sku": "SV088",
+        "catalog_key": "pull",
+        "description": "PS pull station replacement",
+        "unit": "each",
+        "unit_price": 153.36
+      },
+      {
+        "sku": "SV095",
+        "catalog_key": "ext_recharge",
+        "description": "EXT recharge, ABC",
+        "unit": "each",
+        "unit_price": 36.72
+      },
+      {
+        "sku": "SV102",
+        "catalog_key": "ext_hydro",
+        "description": "EXT hydrostatic test",
+        "unit": "each",
+        "unit_price": 49.68
+      },
+      {
+        "sku": "SV109",
+        "catalog_key": "ext_new",
+        "description": "EXT new unit 10lb ABC",
+        "unit": "each",
+        "unit_price": 99.36
+      },
+      {
+        "sku": "SV116",
+        "catalog_key": "eml_batt",
+        "description": "EL battery replacement",
+        "unit": "each",
+        "unit_price": 41.04
+      },
+      {
+        "sku": "SV123",
+        "catalog_key": "exit_unit",
+        "description": "EXIT combo unit replacement",
+        "unit": "each",
+        "unit_price": 190.08
+      },
+      {
+        "sku": "SV130",
+        "catalog_key": "trip",
+        "description": "Service call / trip",
+        "unit": "visit",
+        "unit_price": 102.6
+      }
+    ]
+  },
+  "317": {
+    "branch": "317",
+    "name": "Branch 317 (acquired 2025)",
+    "items": [
+      {
+        "sku": "P024",
+        "catalog_key": "head_std",
+        "description": "Head replacement - standard response pendant",
+        "unit": "each",
+        "unit_price": 63.92
+      },
+      {
+        "sku": "P031",
+        "catalog_key": "head_sidewall",
+        "description": "Head replacement - sidewall",
+        "unit": "each",
+        "unit_price": 77.08
+      },
+      {
+        "sku": "P038",
+        "catalog_key": "escutcheon",
+        "description": "Trim ring / escutcheon",
+        "unit": "each",
+        "unit_price": 13.16
+      },
+      {
+        "sku": "P045",
+        "catalog_key": "gauge",
+        "description": "Pressure gauge swap",
+        "unit": "each",
+        "unit_price": 90.24
+      },
+      {
+        "sku": "P052",
+        "catalog_key": "fdc_cap",
+        "description": "Siamese cap replacement",
+        "unit": "each",
+        "unit_price": 54.52
+      },
+      {
+        "sku": "P059",
+        "catalog_key": "spare_cab",
+        "description": "Spare sprinkler box refill",
+        "unit": "each",
+        "unit_price": 136.3
+      },
+      {
+        "sku": "P066",
+        "catalog_key": "hanger",
+        "description": "Pipe hanger fix",
+        "unit": "each",
+        "unit_price": 69.56
+      },
+      {
+        "sku": "P073",
+        "catalog_key": "tamper",
+        "description": "Tamper switch swap",
+        "unit": "each",
+        "unit_price": 249.1
+      },
+      {
+        "sku": "P080",
+        "catalog_key": "smoke",
+        "description": "Smoke head swap",
+        "unit": "each",
+        "unit_price": 110.92
+      },
+      {
+        "sku": "P087",
+        "catalog_key": "horn_strobe",
+        "description": "Horn strobe swap",
+        "unit": "each",
+        "unit_price": 146.64
+      },
+      {
+        "sku": "P094",
+        "catalog_key": "panel_batt",
+        "description": "Panel battery set",
+        "unit": "pair",
+        "unit_price": 120.32
+      },
+      {
+        "sku": "P101",
+        "catalog_key": "pull",
+        "description": "Manual station swap",
+        "unit": "each",
+        "unit_price": 133.48
+      },
+      {
+        "sku": "P108",
+        "catalog_key": "ext_recharge",
+        "description": "Recharge - dry chem",
+        "unit": "each",
+        "unit_price": 31.96
+      },
+      {
+        "sku": "P115",
+        "catalog_key": "ext_hydro",
+        "description": "Hydro test - dry chem",
+        "unit": "each",
+        "unit_price": 43.24
+      },
+      {
+        "sku": "P122",
+        "catalog_key": "ext_new",
+        "description": "New extinguisher 10 lb ABC installed",
+        "unit": "each",
+        "unit_price": 86.48
+      },
+      {
+        "sku": "P129",
+        "catalog_key": "eml_batt",
+        "description": "Battery - emergency light",
+        "unit": "each",
+        "unit_price": 35.72
+      },
+      {
+        "sku": "P136",
+        "catalog_key": "exit_unit",
+        "description": "Exit/EM light combo swap",
+        "unit": "each",
+        "unit_price": 165.44
+      },
+      {
+        "sku": "P143",
+        "catalog_key": "trip",
+        "description": "Return trip",
+        "unit": "visit",
+        "unit_price": 89.3
+      }
+    ]
+  }
+}

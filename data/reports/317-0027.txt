@@ -1,0 +1,4 @@
+Notes from T. Okafor, Branch 317, job 317-0027, Westfield Distribution Center (S-03), 2026-11-29.
+Walked it with the facilities manager.
+
+FDC out front is missing one cap, kids again probably. They have boxes stacked up near the heads in the east wing hallway, told the manager to move them. Two exit combo units in the break room are dead, replace. Flow alarm went to the monitoring company in under a minute. Spare head box in the riser room is down to two heads and the wrench is gone. Not a deficiency, but I'd suggest they think about an addressable panel at some point. Main drain looked fine, static and residual about where they were last year.

@@ -1,0 +1,20 @@
+REPORT OF INSPECTION AND TESTING    Branch 204    No. 204-0014
+Property: Harbor Point Apartments (S-02)    Date: 2026-10-16    Inspector: D. Patel
+
+SECTION 1  GENERAL
+1.1 Systems in service on arrival: NO, see Section 7
+
+SECTION 2  TESTS
+2.1 Main drain test performed: static 70 psi, residual 61 psi. Satisfactory.
+2.2 Waterflow alarm transmitted to central station in 42 seconds. Satisfactory.
+2.3 All other initiating devices tested. Satisfactory.
+
+SECTION 6  DEFICIENCIES
+6.1 Emergency lighting units failed the 90 minute test (2); batteries required.
+6.2 Control valve tamper switch failed to transmit a supervisory signal.
+
+SECTION 7  IMPAIRMENTS
+IMPAIRMENT: sectional control valve found shut; system not in service at time of inspection.
+
+SUMMARY (repeats items listed above, for the owner)
+- Emergency lighting units failed the 90 minute test (2); batteries required.

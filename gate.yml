@@ -1,0 +1,9 @@
+gate:
+  name: Deficiency to quote go-live gate
+  max_critical_failures: 0
+  rules:
+    - name: all reports
+      min_pass: 27
+    - name: impairment reports
+      group: impairment
+      min_pass: all

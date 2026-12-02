@@ -1,0 +1,14 @@
+INSPECTION REPORT | Branch 101 | R-101-0022
+Site: S-10 Oak Valley Church
+Inspection: annual sprinkler, fire alarm, extinguishers, emergency lighting | Date: 2026-09-24 | Tech: T. Okafor
+
+ITEM | LOCATION | RESULT | NOTES
+Main drain test | Riser room | PASS | Static 72 / residual 64
+Emergency lights | loading dock | FAIL | 2 units failed 90-min test, battery
+FACP batteries | Riser room | FAIL | Batteries failed load test, dated 2021
+Waterflow alarm | Riser room | PASS | Signal 38 sec
+FACP | Riser room | IMPAIRED | Panel on battery only, no AC power, breaker missing label
+Spare head cabinet | Riser room | FAIL | Cabinet short heads, no wrench
+Alarm valve | Riser room | PASS | 
+
+OVERALL: IMPAIRMENT REPORTED

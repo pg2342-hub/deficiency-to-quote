@@ -1,0 +1,22 @@
+REPORT OF INSPECTION AND TESTING    Branch 204    No. 204-0005
+Property: Cedar Ridge Senior Living (S-05)    Date: 2026-10-07    Inspector: R. Alvarez
+
+SECTION 1  GENERAL
+1.1 Systems in service on arrival: YES
+
+SECTION 2  TESTS
+2.1 Main drain test performed: static 70 psi, residual 61 psi. Satisfactory.
+2.2 Waterflow alarm transmitted to central station in 42 seconds. Satisfactory.
+2.3 All other initiating devices tested. Satisfactory.
+
+SECTION 6  DEFICIENCIES
+6.1 Fire alarm control panel standby batteries failed the load test.
+6.2 Fire department connection is missing 3 caps.
+6.3 Portable extinguishers found undercharged: 3 units.
+6.N One escutcheon was loose and was reseated by the inspector during the visit, no charge.
+
+SECTION 7  IMPAIRMENTS
+None.
+
+SUMMARY (repeats items listed above, for the owner)
+- Fire alarm control panel standby batteries failed the load test.
