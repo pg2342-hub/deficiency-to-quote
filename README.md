@@ -17,7 +17,15 @@ Turns fire and life safety inspection reports into priced repair quotes an offic
 
 The go-live gate (`gate.yml`) needs 27 of 30 reports passing every check on every run, every impairment report passing, and zero critical errors. Critical means billing more of an item than the report supports, or missing an impairment.
 
-RESULTS_TABLE
+| Drafter | Reports passing on all 3 runs | Critical errors | Gate |
+|---|---|---|---|
+| Keyword template | 10 of 30 | 20 (missed 3 of 8 impairments; billed $3,700 beyond the reports on run 1) | NO-GO |
+| Claude, first prompt | 15 of 30 | 0 | NO-GO |
+| Claude with guardrails | 30 of 30 | 0 | GO |
+
+The first prompt said an impairment was any system "or part of one" that would not work in a fire. Claude took that literally and flagged single failed devices (a broken pull station, a dead horn strobe, a tamper switch) as same-day impairment calls, and it treated a hydrostatic test that was due as something to evaluate rather than quote. The second prompt (`quote/claude_agent.py`) defines an impairment as a whole system or zone out of service and says due periodic work is billable. The first prompt's runs and grades are kept in `runs/claude_v1` and `reports/claude_v1`.
+
+Claude's three runs cost $2.93 for 90 drafts at list price, about $0.03 a report, with a median of 6 seconds per report.
 
 ## Run it
 

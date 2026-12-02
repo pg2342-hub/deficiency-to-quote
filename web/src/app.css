@@ -57,3 +57,4 @@ table.lines { width: 100%; border-collapse: collapse; font-size: 13px; margin-to
   .queue { max-height: 260px; border-right: 0; border-bottom: 1px solid var(--rule, #ddd); }
   .pane { border-right: 0; overflow: visible; }
 }
+.skips h2,.problems h2{all:unset;display:block;font:500 13px/1.3 var(--sans);color:var(--ink);margin:16px 0 6px}

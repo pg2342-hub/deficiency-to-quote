@@ -150,6 +150,9 @@ def main() -> None:
         clr = summarize(cl)
         setups.append(("Claude with guardrails", clr))
         rows_meta.append(("Claude with guardrails", "Reads the report, searches the branch price book, checks the contract; code prices and traces every line", cl, clr))
+    v1 = load("claude_v1")
+    if v1:
+        rows_meta.append(("Claude, first prompt", "Same tools, but its rules let any failed device count as an impairment, so a broken pull station became a same-day call", v1, summarize(v1)))
 
     def score(res, rows):
         npass = sum(r["pass"] for r in rows.values())
